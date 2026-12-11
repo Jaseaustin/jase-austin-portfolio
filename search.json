@@ -1,0 +1,156 @@
+[
+  {
+    "objectID": "projects/nba-stats.html",
+    "href": "projects/nba-stats.html",
+    "title": "NBA Player Stats Analyzer",
+    "section": "",
+    "text": "A Python program I designed and wrote from scratch that loads NBA player statistics and lets you analyze and compare players."
+  },
+  {
+    "objectID": "projects/nba-stats.html#overview",
+    "href": "projects/nba-stats.html#overview",
+    "title": "NBA Player Stats Analyzer",
+    "section": "",
+    "text": "A Python program I designed and wrote from scratch that loads NBA player statistics and lets you analyze and compare players."
+  },
+  {
+    "objectID": "projects/nba-stats.html#what-i-built",
+    "href": "projects/nba-stats.html#what-i-built",
+    "title": "NBA Player Stats Analyzer",
+    "section": "What I built",
+    "text": "What I built\n\nFunctions to read and organize player stats from a data file\nCalculations to summarize and compare player performance"
+  },
+  {
+    "objectID": "projects/nba-stats.html#skills-shown",
+    "href": "projects/nba-stats.html#skills-shown",
+    "title": "NBA Player Stats Analyzer",
+    "section": "Skills shown",
+    "text": "Skills shown\nPython · writing reusable functions · working with data files · testing"
+  },
+  {
+    "objectID": "projects/lamb-lotion.html",
+    "href": "projects/lamb-lotion.html",
+    "title": "Lamb Lotion Sales Dashboard",
+    "section": "",
+    "text": "For a BA 215 consulting case, Lamb Lotion needed a clear view of its sales across channels, products, and customers."
+  },
+  {
+    "objectID": "projects/lamb-lotion.html#the-challenge",
+    "href": "projects/lamb-lotion.html#the-challenge",
+    "title": "Lamb Lotion Sales Dashboard",
+    "section": "",
+    "text": "For a BA 215 consulting case, Lamb Lotion needed a clear view of its sales across channels, products, and customers."
+  },
+  {
+    "objectID": "projects/lamb-lotion.html#the-data",
+    "href": "projects/lamb-lotion.html#the-data",
+    "title": "Lamb Lotion Sales Dashboard",
+    "section": "The data",
+    "text": "The data\n\n4,300+ invoice records\n$767K in total sales, 2020–2026"
+  },
+  {
+    "objectID": "projects/lamb-lotion.html#what-i-did",
+    "href": "projects/lamb-lotion.html#what-i-did",
+    "title": "Lamb Lotion Sales Dashboard",
+    "section": "What I did",
+    "text": "What I did\n\nCleaned the invoice records so they could be summarized reliably\nAnalyzed sales by channel, product, and customer with pivot tables and lookup formulas\nBuilt an executive dashboard with KPI cards and 5 dynamic charts that update with the data"
+  },
+  {
+    "objectID": "projects/lamb-lotion.html#skills-shown",
+    "href": "projects/lamb-lotion.html#skills-shown",
+    "title": "Lamb Lotion Sales Dashboard",
+    "section": "Skills shown",
+    "text": "Skills shown\nData cleaning · pivot tables · XLOOKUP · dashboard design · business communication"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jase Austin",
+    "section": "",
+    "text": "I’m a Business Analytics student at Brigham Young University–Idaho (expected March 2028, 3.8 GPA) who likes turning messy data into clear answers. I build data models and dashboards in Power BI and Excel, and analyze data with Python (Polars) and R.\nI’m looking for business and data analyst internships where I can help teams make better decisions with data.\nView my resume Email me LinkedIn"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Jase Austin",
+    "section": "Featured projects",
+    "text": "Featured projects\n\n\nTEDx Talks Analysis\nPower BI · 2026\nWhat makes a talk a “hit”? A 7-table data model and 31 DAX measures across 8,000+ TED and TEDx talks.\n\n\nLamb Lotion Sales Dashboard\nExcel · 2026\nAn executive dashboard built from 4,300+ cleaned invoice records covering $767K in sales.\n\n\nNBA Player Stats Analyzer\nPython · 2026\nA Python program I designed and wrote from scratch to load and analyze NBA player statistics."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Jase Austin",
+    "section": "Skills",
+    "text": "Skills\n\n\n\n\n\n\n\nArea\nTools\n\n\n\n\nData visualization & BI\nPower BI (data modeling, DAX, dashboard design), lets-plot\n\n\nProgramming\nPython (Polars), R\n\n\nTools\nQuarto, Excel (pivot tables, XLOOKUP), Git & GitHub\n\n\nLanguages\nEnglish (native), Spanish (fluent)"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Jase Austin",
+    "section": "",
+    "text": "Brigham Young University–Idaho — Rexburg, ID B.S. Business Analytics · Expected March 2028 · GPA: 3.8\n\nRelevant coursework: Business Analytics, Data Science Programming, Business Spreadsheet Analysis, Statistics with R, Operations Management, Financial Management, Programming with Functions, Accounting"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Jase Austin",
+    "section": "",
+    "text": "Brigham Young University–Idaho — Rexburg, ID B.S. Business Analytics · Expected March 2028 · GPA: 3.8\n\nRelevant coursework: Business Analytics, Data Science Programming, Business Spreadsheet Analysis, Statistics with R, Operations Management, Financial Management, Programming with Functions, Accounting"
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Jase Austin",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nData visualization & BI: Power BI (data modeling, DAX measures, dashboard design), lets-plot\nProgramming: Python (Polars), R\nTools: Quarto, Git & GitHub, Excel (pivot tables, XLOOKUP, etc.)\nLanguages: English (native), Spanish (fluent)"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Jase Austin",
+    "section": "Projects",
+    "text": "Projects\nTEDx Talks Analysis — Power BI · Sep 2026–Present\n\nAnalyzed 8,000+ TED and TEDx talks (2017 and 2026 data) to find what makes a talk a “hit” (top 25% of views for its year)\nBuilt a 7-table Power BI data model with 31 DAX measures covering reach, engagement, ratings, and hit rate\n\nLamb Lotion Sales Dashboard — Excel · Mar 2026\n\nCleaned and analyzed 4,300+ invoice records ($767K in sales, 2020–2026) for a BA 215 consulting case\nBuilt an executive dashboard with KPI cards and 5 dynamic charts by channel, product, and customer\n\nData Science Portfolio Website — Quarto, Git, GitHub Actions · Dec 2026\n\nBuilt and published this portfolio site with Quarto, using a GitHub Actions workflow to render and deploy automatically to GitHub Pages"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Jase Austin",
+    "section": "Experience",
+    "text": "Experience\nTeaching Assistant, BA 215 — Brigham Young University–Idaho, Rexburg, ID · Apr–Jul 2026\n\nGraded exams and mini-projects for 35+ students in an advanced Excel course using detailed rubrics\nGave written feedback on student Excel models and dashboards covering formulas, design, and professionalism\n\nPhysical Therapy Technician — Tahi Physical Therapy, Idaho Falls, ID · 2024–Present\n\nAssist physical therapists with patient rehabilitation, guide patients through exercises, and manage patient records\n\nHealth Coordinator (Volunteer) — The Church of Jesus Christ of Latter-day Saints, Piura, Peru · 2022–2024\n\nCoordinated health appointments and follow-ups for 170 people over 8 months\n\nReal Estate Assistant — Century 21, Idaho Falls, ID · 2021–2022\n\nSupported a real estate agent with daily client tasks throughout the buying and selling process"
+  },
+  {
+    "objectID": "projects/tedx.html",
+    "href": "projects/tedx.html",
+    "title": "TEDx Talks Analysis",
+    "section": "",
+    "text": "What makes a TED or TEDx talk a hit? I defined a hit as a talk in the top 25% of views for its year, so older talks don’t win just by being online longer, and compared talks from 2017 and 2026."
+  },
+  {
+    "objectID": "projects/tedx.html#the-question",
+    "href": "projects/tedx.html#the-question",
+    "title": "TEDx Talks Analysis",
+    "section": "",
+    "text": "What makes a TED or TEDx talk a hit? I defined a hit as a talk in the top 25% of views for its year, so older talks don’t win just by being online longer, and compared talks from 2017 and 2026."
+  },
+  {
+    "objectID": "projects/tedx.html#the-data",
+    "href": "projects/tedx.html#the-data",
+    "title": "TEDx Talks Analysis",
+    "section": "The data",
+    "text": "The data\n\n8,000+ TED and TEDx talks\nTwo snapshots: 2017 and 2026"
+  },
+  {
+    "objectID": "projects/tedx.html#what-i-built",
+    "href": "projects/tedx.html#what-i-built",
+    "title": "TEDx Talks Analysis",
+    "section": "What I built",
+    "text": "What I built\n\nA 7-table Power BI data model connecting talks, speakers, and engagement data\n31 DAX measures covering four themes:\n\nReach — views and audience size\nEngagement — how viewers interact with a talk\nRatings — how audiences rated talks\nHit rate — the share of talks reaching the top 25% for their year\n\nA multi-page report with insight-sentence titles, focused charts, and navigation buttons"
+  },
+  {
+    "objectID": "projects/tedx.html#skills-shown",
+    "href": "projects/tedx.html#skills-shown",
+    "title": "TEDx Talks Analysis",
+    "section": "Skills shown",
+    "text": "Skills shown\nData modeling · DAX · dashboard design · defining a fair success metric"
+  }
+]
