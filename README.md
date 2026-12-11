@@ -2,8 +2,8 @@
 
 Personal portfolio for Jase Austin, Business Analytics student at BYU–Idaho. It includes my resume and selected data projects in Power BI, Excel, and Python.
 
-**Live site:** https://YOUR-USERNAME.github.io/jase-austin-portfolio/
-**Resume:** https://YOUR-USERNAME.github.io/jase-austin-portfolio/resume.html
+**Live site:** https://jaseaustin.github.io/jase-austin-portfolio/
+**Resume:** https://jaseaustin.github.io/jase-austin-portfolio/resume.html
 
 ## Contents
 
