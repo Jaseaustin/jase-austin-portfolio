@@ -1,0 +1,29 @@
+---
+title: "TEDx Talks Analysis"
+subtitle: "Power BI · Sep 2026–Present"
+---
+
+## The question
+
+What makes a TED or TEDx talk a **hit**? I defined a hit as a talk in the **top 25% of views for its year**, so older talks don't win just by being online longer, and compared talks from 2017 and 2026.
+
+## The data
+
+- 8,000+ TED and TEDx talks
+- Two snapshots: 2017 and 2026
+
+## What I built
+
+- A **7-table Power BI data model** connecting talks, speakers, and engagement data
+- **31 DAX measures** covering four themes:
+  - **Reach** — views and audience size
+  - **Engagement** — how viewers interact with a talk
+  - **Ratings** — how audiences rated talks
+  - **Hit rate** — the share of talks reaching the top 25% for their year
+- A multi-page report with insight-sentence titles, focused charts, and navigation buttons
+
+## Skills shown
+
+Data modeling · DAX · dashboard design · defining a fair success metric
+
+<!-- TODO: add 1–2 screenshots of the report, e.g. ![Report overview](tedx-overview.png), and 2–3 key findings. -->

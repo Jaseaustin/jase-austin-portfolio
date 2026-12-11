@@ -1,0 +1,49 @@
+---
+title: "Jase Austin"
+subtitle: "Business Analytics · BYU–Idaho"
+toc: false
+---
+
+::: {.hero}
+I'm a Business Analytics student at Brigham Young University–Idaho (expected March 2028, 3.8 GPA) who likes turning messy data into clear answers. I build data models and dashboards in **Power BI** and **Excel**, and analyze data with **Python (Polars)** and **R**.
+
+I'm looking for business and data analyst internships where I can help teams make better decisions with data.
+
+[View my resume](resume.qmd){.btn .btn-primary} [Email me](mailto:jaseaustin15@gmail.com){.btn .btn-outline-primary} [LinkedIn](https://www.linkedin.com/in/jaseaustin){.btn .btn-outline-primary}
+:::
+
+## Featured projects
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .project-card}
+### [TEDx Talks Analysis](projects/tedx.qmd)
+**Power BI** · 2026
+
+What makes a talk a "hit"? A 7-table data model and 31 DAX measures across 8,000+ TED and TEDx talks.
+:::
+
+::: {.g-col-12 .g-col-md-4 .project-card}
+### [Lamb Lotion Sales Dashboard](projects/lamb-lotion.qmd)
+**Excel** · 2026
+
+An executive dashboard built from 4,300+ cleaned invoice records covering $767K in sales.
+:::
+
+::: {.g-col-12 .g-col-md-4 .project-card}
+### [NBA Player Stats Analyzer](projects/nba-stats.qmd)
+**Python** · 2026
+
+A Python program I designed and wrote from scratch to load and analyze NBA player statistics.
+:::
+
+:::
+
+## Skills
+
+| Area | Tools |
+|---|---|
+| Data visualization & BI | Power BI (data modeling, DAX, dashboard design), lets-plot |
+| Programming | Python (Polars), R |
+| Tools | Quarto, Excel (pivot tables, XLOOKUP), Git & GitHub |
+| Languages | English (native), Spanish (fluent) |

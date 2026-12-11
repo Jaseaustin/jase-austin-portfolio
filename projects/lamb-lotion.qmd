@@ -1,0 +1,25 @@
+---
+title: "Lamb Lotion Sales Dashboard"
+subtitle: "Excel · Mar 2026"
+---
+
+## The challenge
+
+For a BA 215 consulting case, Lamb Lotion needed a clear view of its sales across channels, products, and customers.
+
+## The data
+
+- 4,300+ invoice records
+- $767K in total sales, 2020–2026
+
+## What I did
+
+- **Cleaned** the invoice records so they could be summarized reliably
+- **Analyzed** sales by channel, product, and customer with pivot tables and lookup formulas
+- **Built an executive dashboard** with KPI cards and 5 dynamic charts that update with the data
+
+## Skills shown
+
+Data cleaning · pivot tables · XLOOKUP · dashboard design · business communication
+
+<!-- TODO: add a screenshot of the dashboard, e.g. ![Dashboard](lamb-lotion-dashboard.png) -->

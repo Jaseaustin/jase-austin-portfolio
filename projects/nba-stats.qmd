@@ -1,0 +1,19 @@
+---
+title: "NBA Player Stats Analyzer"
+subtitle: "Python · 2026"
+---
+
+## Overview
+
+A Python program I designed and wrote from scratch that loads NBA player statistics and lets you analyze and compare players.
+
+## What I built
+
+- Functions to read and organize player stats from a data file
+- Calculations to summarize and compare player performance
+
+## Skills shown
+
+Python · writing reusable functions · working with data files · testing
+
+<!-- TODO: link the code repo once it's on GitHub, add a sample of the program's output, and adjust the bullets above to match exactly what your program does. -->

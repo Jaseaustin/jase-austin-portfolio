@@ -1,0 +1,55 @@
+---
+title: "Jase Austin"
+subtitle: "Idaho Falls, ID · [jaseaustin15@gmail.com](mailto:jaseaustin15@gmail.com) · [linkedin.com/in/jaseaustin](https://www.linkedin.com/in/jaseaustin)"
+toc: true
+toc-title: "Resume"
+---
+
+## Education
+
+**Brigham Young University–Idaho** — Rexburg, ID
+B.S. Business Analytics · Expected March 2028 · GPA: 3.8
+
+- Relevant coursework: Business Analytics, Data Science Programming, Business Spreadsheet Analysis, Statistics with R, Operations Management, Financial Management, Programming with Functions, Accounting
+
+## Technical Skills
+
+- **Data visualization & BI:** Power BI (data modeling, DAX measures, dashboard design), lets-plot
+- **Programming:** Python (Polars), R
+- **Tools:** Quarto, Git & GitHub, Excel (pivot tables, XLOOKUP, etc.)
+- **Languages:** English (native), Spanish (fluent)
+
+## Projects
+
+**[TEDx Talks Analysis](projects/tedx.qmd)** — Power BI · Sep 2026–Present
+
+- Analyzed 8,000+ TED and TEDx talks (2017 and 2026 data) to find what makes a talk a "hit" (top 25% of views for its year)
+- Built a 7-table Power BI data model with 31 DAX measures covering reach, engagement, ratings, and hit rate
+
+**[Lamb Lotion Sales Dashboard](projects/lamb-lotion.qmd)** — Excel · Mar 2026
+
+- Cleaned and analyzed 4,300+ invoice records ($767K in sales, 2020–2026) for a BA 215 consulting case
+- Built an executive dashboard with KPI cards and 5 dynamic charts by channel, product, and customer
+
+**Data Science Portfolio Website** — Quarto, Git, GitHub Actions · Dec 2026
+
+- Built and published this portfolio site with Quarto, using a GitHub Actions workflow to render and deploy automatically to GitHub Pages
+
+## Experience
+
+**Teaching Assistant, BA 215** — Brigham Young University–Idaho, Rexburg, ID · Apr–Jul 2026
+
+- Graded exams and mini-projects for 35+ students in an advanced Excel course using detailed rubrics
+- Gave written feedback on student Excel models and dashboards covering formulas, design, and professionalism
+
+**Physical Therapy Technician** — Tahi Physical Therapy, Idaho Falls, ID · 2024–Present
+
+- Assist physical therapists with patient rehabilitation, guide patients through exercises, and manage patient records
+
+**Health Coordinator (Volunteer)** — The Church of Jesus Christ of Latter-day Saints, Piura, Peru · 2022–2024
+
+- Coordinated health appointments and follow-ups for 170 people over 8 months
+
+**Real Estate Assistant** — Century 21, Idaho Falls, ID · 2021–2022
+
+- Supported a real estate agent with daily client tasks throughout the buying and selling process
